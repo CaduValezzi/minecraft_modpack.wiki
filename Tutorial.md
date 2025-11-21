@@ -41,7 +41,7 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
     
   <img width="647" height="895" alt="image" src="https://github.com/user-attachments/assets/d6ca97ba-fda3-4d15-970e-72db36959720" />
 
-4. Após a instalar a instancia clique nos 3 pontos no menu dela e depois em "Open Folder":
+4. Após a instalar a instancia clique nos 3 pontos no menu dela e depois em "Open Folder" (essa será a pasta da sua instancia):
   
   <img width="1452" height="155" alt="image" src="https://github.com/user-attachments/assets/05bd3b2e-cbba-4870-b97d-4631469d52b2" />
  
@@ -51,10 +51,13 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 
   <img width="1438" height="439" alt="image" src="https://github.com/user-attachments/assets/0050dcc2-747e-46dd-be1e-f180a3686a89" />
 
-6. Entre no zip até achar a pasta "mods":
+6. Entre no zip até achar a pasta "mods" e copie ela:
  
   <img width="1422" height="271" alt="image" src="https://github.com/user-attachments/assets/a35a35a5-d3a2-46b4-addb-6eb09583a843" />
 
+7. Cole ela na pasta da sua instancia:
+
+  <img width="1438" height="439" alt="image" src="https://github.com/user-attachments/assets/0050dcc2-747e-46dd-be1e-f180a3686a89" />
 
 
 ## Minecraft Pirata
