@@ -30,10 +30,10 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 1. Instale o Modrinth App
 
 2. Logue com sua conta do minecraft (canto superior direito):
-<img width="346" height="125" alt="image" src="https://github.com/user-attachments/assets/9050a49b-32e2-488a-8d1c-e357efb9b625" />
+  <img width="346" height="125" alt="image" src="https://github.com/user-attachments/assets/9050a49b-32e2-488a-8d1c-e357efb9b625" />
 
 3. Clique no "+" para criar uma nova instancia (menu na lateral esquerda)
-<img width="83" height="968" alt="image" src="https://github.com/user-attachments/assets/c2c1e270-3c31-473b-91a8-03f1a7bee33f" />
+  <img width="83" height="968" alt="image" src="https://github.com/user-attachments/assets/c2c1e270-3c31-473b-91a8-03f1a7bee33f" />
 
 
 
