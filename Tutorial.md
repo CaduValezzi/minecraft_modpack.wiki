@@ -32,8 +32,9 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 2. Logue com sua conta do minecraft (canto superior direito):
   <img width="346" height="125" alt="image" src="https://github.com/user-attachments/assets/9050a49b-32e2-488a-8d1c-e357efb9b625" />
 
-3. Clique no "+" para criar uma nova instancia (menu na lateral esquerda)
+3. Clique no "+" (circulado em vermelho) para criar uma nova instancia (menu na lateral esquerda)
   <img width="82" height="957" alt="image" src="https://github.com/user-attachments/assets/0181ad4f-a002-4cef-8c41-8e6f4b0708c4" />
+  Após clicar no "+"
 
 
 
