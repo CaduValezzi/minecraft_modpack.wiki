@@ -1,14 +1,9 @@
-Opa vamos lá pro tutorial de como baixar os mods
+## Minecraft Original        
 
-Serão alguns passos:
-  1. Baixar o Fabric
-  2. Baixar os mods
-  3. Baixar o Radmin VPN
-  4. Configurar o Rdmin VPN
+Minha recomendação pra baixar o Fabric é o Modrinth App, ele é um launcher de Minecraft original usado para rodar os mods que nós vamos utilizar.
 
-## Clique para escolher qual mine você vai usar
+[clique pra baixar](https://modrinth.com/app)
 
-### [Minecraft Original](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
-
-### [Minecraft Pirata](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
-
+## Minecraft Pirata
+    
+Minha recomendação pra baixar o Fabric é o SkLauncher App, ele é um launcher de Minecraft original/pirata usado para rodar o jogo com mods ou jogar o vanilla (sem mods).  
