@@ -49,7 +49,7 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 
 5. Copie e cole o zip baixado dos mods aqui:
 
-  <img width="1403" height="280" alt="image" src="https://github.com/user-attachments/assets/431b42bd-7051-4a15-bdac-7a9248a153a4" />
+  <img width="1438" height="439" alt="image" src="https://github.com/user-attachments/assets/0050dcc2-747e-46dd-be1e-f180a3686a89" />
 
 
 
