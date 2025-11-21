@@ -1,5 +1,4 @@
 ## Passos 
-Serão alguns passos:
   1. Baixar o Fabric
   2. Baixar os mods
   3. Baixar o Radmin VPN
