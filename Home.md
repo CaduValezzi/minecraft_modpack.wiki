@@ -2,7 +2,7 @@
   1. Baixar o Fabric
   2. Baixar os mods
   3. Baixar o Radmin VPN
-  4. Configurar o Rdmin VPN
+  4. Configurar o Radmin VPN
 
 ## Clique para escolher qual mine você vai usar
 
