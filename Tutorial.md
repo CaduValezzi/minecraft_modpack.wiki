@@ -34,6 +34,7 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 
 3. Clique no "+" (circulado em vermelho) para criar uma nova instancia (menu na lateral esquerda)
   <img width="82" height="957" alt="image" src="https://github.com/user-attachments/assets/0181ad4f-a002-4cef-8c41-8e6f4b0708c4" />
+  
   Após clicar no "+"
 
 
