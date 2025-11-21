@@ -14,7 +14,7 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 [Baixar SKlauncher](https://skmedix.pl/downloads)
 
 # 2. Baixar os mods
-1. entre no meu [repositorio] (https://github.com/CaduValezzi/minecraft_modpack)
+1. entre no meu [repositorio](https://github.com/CaduValezzi/minecraft_modpack)
 2. Clique no botão verde "Code"
   
   <img width="566" height="76" alt="image" src="https://github.com/user-attachments/assets/fd2afee5-e270-4c90-92bc-f9c7908542fa" />
