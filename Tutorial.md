@@ -1,7 +1,8 @@
 # 1. Baixar o Fabric
-## Minecraft Original        
 
 Aviso: caso você já saiba instalar manualmente o Fabric pode ignorar esse passo
+
+## Minecraft Original        
 
 Minha recomendação pra baixar o Fabric é o Modrinth App, ele é um launcher de Minecraft original usado para rodar os mods que nós vamos utilizar.
 
@@ -22,3 +23,12 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
 3. Clique em "Download ZIP"
   <img width="573" height="442" alt="image" src="https://github.com/user-attachments/assets/207f253b-3d35-4404-8f85-abff30c5d24a" />
 
+# 3. Instalar os mods
+
+## Minecraft Original        
+
+Minha recomendação pra baixar o Fabric é o Modrinth App, ele é um launcher de Minecraft original usado para rodar os mods que nós vamos utilizar.
+
+[Baixar Modrinth](https://modrinth.com/app)
+
+## Minecraft Pirata
