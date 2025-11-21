@@ -6,7 +6,7 @@
 
 ## Clique para escolher qual mine você vai usar
 
-### [Minecraft Original](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
+ [Minecraft Original](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
 
-### [Minecraft Pirata](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
+ [Minecraft Pirata](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
 
