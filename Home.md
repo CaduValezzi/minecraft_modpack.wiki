@@ -4,6 +4,8 @@
   3. Baixar o Radmin VPN
   4. Configurar o Radmin VPN
 
+Clique para o tutorial
+
 ## Clique para escolher qual mine você vai usar
 
  [Minecraft Original](https://github.com/CaduValezzi/minecraft_modpack/wiki/Minecraft-Original)
