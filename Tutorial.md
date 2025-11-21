@@ -47,5 +47,10 @@ Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher
  
   <img width="291" height="208" alt="image" src="https://github.com/user-attachments/assets/f077b53b-f959-4750-8e3b-428c16581efd" />
 
+5. Entre na pasta "mods" 
+
+  <img width="1403" height="280" alt="image" src="https://github.com/user-attachments/assets/431b42bd-7051-4a15-bdac-7a9248a153a4" />
+
+
 
 ## Minecraft Pirata
