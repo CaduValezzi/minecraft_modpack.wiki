@@ -12,3 +12,5 @@ Minha recomendação pra baixar o Fabric é o Modrinth App, ele é um launcher d
 Minha recomendação pra baixar o Fabric é o Sklauncher App, ele é um launcher de Minecraft original/pirata usado para rodar o jogo com mods ou jogar o vanilla (sem mods).  
 
 [Baixar SKlauncher](https://skmedix.pl/downloads)
+
+# 2. Baixar os mods
